@@ -1,0 +1,474 @@
+[2025-12-28 02:03:31] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [255. 255. 255.])
+[2025-12-28 02:03:32] Kliknięto w kopertę w oknie 0
+[2025-12-28 02:03:35] Błąd szukania okna czatu: 
+[2025-12-28 02:03:35] [OSTRZEŻENIE] Nie wykryto okna czatu po kliknięciu! Przerywam.
+[2025-12-28 02:03:37] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [255. 255. 255.])
+[2025-12-28 02:03:38] Kliknięto w kopertę w oknie 0
+[2025-12-28 02:03:41] Błąd szukania okna czatu: 
+[2025-12-28 02:03:41] [OSTRZEŻENIE] Nie wykryto okna czatu po kliknięciu! Przerywam.
+[2025-12-28 02:05:04] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [255. 255. 255.])
+[2025-12-28 02:05:05] Kliknięto w kopertę w oknie 0
+[2025-12-28 02:05:08] Błąd szukania okna czatu: 
+[2025-12-28 02:05:08] [OSTRZEŻENIE] Nie wykryto okna czatu po kliknięciu! Przerywam.
+[2025-12-28 02:05:10] [DETEKCJA] Wykryto kopertę w oknie 3 (Kolor: [201.28 202.28 203.28])
+[2025-12-28 02:05:12] Kliknięto w kopertę w oknie 3
+[2025-12-28 02:05:15] Błąd szukania okna czatu: 
+[2025-12-28 02:05:15] [OSTRZEŻENIE] Nie wykryto okna czatu po kliknięciu! Przerywam.
+[2025-12-28 02:06:21] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:06:23] Kliknięto w kopertę w oknie 0
+[2025-12-28 02:06:25] Błąd szukania okna czatu: 
+[2025-12-28 02:06:25] [OSTRZEŻENIE] Nie wykryto okna czatu po kliknięciu! Przerywam.
+[2025-12-28 02:06:28] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:06:29] Kliknięto w kopertę w oknie 0
+[2025-12-28 02:06:32] Błąd szukania okna czatu: 
+[2025-12-28 02:06:32] [OSTRZEŻENIE] Nie wykryto okna czatu po kliknięciu! Przerywam.
+[2025-12-28 02:06:35] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:06:36] Kliknięto w kopertę w oknie 0
+[2025-12-28 02:09:01] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:09:02] Kliknięto w kopertę w oknie 0 (747,216)
+[2025-12-28 02:09:03] Błąd szukania okna czatu: 
+[2025-12-28 02:09:03] Kliknięto w kopertę w oknie 0 (743,215)
+[2025-12-28 02:09:05] Błąd szukania okna czatu: 
+[2025-12-28 02:09:05] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 02:09:06] Błąd szukania okna czatu: 
+[2025-12-28 02:09:06] [OSTRZEŻENIE] Nie wykryto okna czatu po kliknięciach! Przerywam.
+[2025-12-28 02:26:42] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:26:43] Kliknięto w kopertę w oknie 0 (744,215)
+[2025-12-28 02:26:46] Znaleziono okno czatu (send) w: (1290, 517, 288, 40)
+[2025-12-28 02:26:46] [OCR] Odczytany tekst: 
+[2025-12-28 02:26:46] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 02:27:36] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 02:27:37] Kliknięto w kopertę w oknie 4 (2502,980)
+[2025-12-28 02:27:39] Znaleziono okno czatu (send) w: (1290, 517, 288, 40)
+[2025-12-28 02:27:40] [OCR] Odczytany tekst: 
+[2025-12-28 02:27:40] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 02:31:31] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:31:32] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 02:31:34] Znaleziono okno czatu w: (92, 123, 378, 238)
+[2025-12-28 02:31:34] [OCR] Odczytany tekst: Lv. 20] Head : siema
+[2025-12-28 02:31:34] [AKCJA] Odpowiedź: elo
+[2025-12-28 02:35:25] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:35:26] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 02:35:27] Znaleziono okno czatu w: (2, 33, 378, 238)
+[2025-12-28 02:35:28] [OCR] Odczytany tekst: Lv„2D] Head : sema
+z
+[2025-12-28 02:35:28] [AKCJA] Odpowiedź: ?
+[2025-12-28 02:35:30] [INFO] Pozycja pola wpisywania: 22,283
+[2025-12-28 02:40:18] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:40:19] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 02:40:21] Znaleziono okno czatu w: (70, 271, 366, 49)
+[2025-12-28 02:40:21] [OCR] Odczytany tekst: i
+[2025-12-28 02:40:21] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 02:40:23] [INFO] Pozycja pola wpisywania: 90,521
+[2025-12-28 02:53:32] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:53:33] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 02:53:35] Znaleziono okno czatu w: (32, 63, 378, 238)
+[2025-12-28 02:53:35] [OCR] Odczytany tekst: Lv. 20] Head : siema
+17 r
+[2025-12-28 02:53:35] [AKCJA] Odpowiedź: elo
+[2025-12-28 02:53:38] [INFO] Pozycja pola wpisywania: 52,273
+[2025-12-28 02:53:55] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:53:56] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 02:53:58] Znaleziono okno czatu (send) w: (371, 281, 57, 31)
+[2025-12-28 02:53:58] [OCR] Odczytany tekst: 
+[2025-12-28 02:53:58] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 02:54:01] [INFO] Pozycja pola wpisywania: 391,491
+[2025-12-28 02:54:40] [DETEKCJA] Wykryto kopertę w oknie 3 (Kolor: [255. 255. 255.])
+[2025-12-28 02:54:42] Kliknięto w kopertę w oknie 3 (745,981)
+[2025-12-28 02:54:44] Znaleziono okno czatu (send) w: (741, 0, 62, 34)
+[2025-12-28 02:54:45] [OCR] Odczytany tekst: . jgactwo czesc ] — eryndos bogactwo
+”. ł (iodt
+p
+8 g
+s Jactwo czesc 1 bigactwo €
+ą ł Ghpdf
+225 - jactwo czesc 1
+[2025-12-28 02:54:45] [AKCJA] Odpowiedź: ?
+[2025-12-28 02:56:09] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 02:56:10] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 02:56:12] Znaleziono okno czatu w: (92, 123, 378, 238)
+[2025-12-28 02:56:13] [OCR] Odczytany tekst: Lv. 20] Head : siema
+[2025-12-28 02:56:13] [AKCJA] Odpowiedź: siema
+[2025-12-28 02:56:14] [INFO] Pozycja pola wpisywania: 112,333
+[2025-12-28 03:13:21] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 03:13:22] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:13:25] Znaleziono okno czatu (send) w: (311, 221, 57, 31)
+[2025-12-28 03:13:25] [OCR] Odczytany tekst: sk
+Górnik 1
+jany masyszdsszmy
+›n mERĘZN ssmi - Zwterzsk
+[2025-12-28 03:13:25] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 03:13:27] [INFO] Pozycja pola wpisywania: 331,431
+[2025-12-28 03:18:43] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 03:18:44] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:18:45] Znaleziono okno czatu w: (32, 63, 378, 238)
+[2025-12-28 03:18:46] [OCR] Odczytany tekst: Lv. 20] Head : siema
+[2025-12-28 03:18:46] [AKCJA] Odpowiedź: elo
+[2025-12-28 03:18:48] [INFO] Pozycja pola wpisywania: 221,281
+[2025-12-28 03:19:12] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 03:19:13] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:19:15] Znaleziono okno czatu (send) w: (371, 281, 57, 31)
+[2025-12-28 03:19:16] [OCR] Odczytany tekst: 
+[2025-12-28 03:19:16] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 03:19:18] [INFO] Pozycja pola wpisywania: 399,309
+[2025-12-28 03:19:50] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 03:19:51] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:19:53] Znaleziono okno czatu (send) w: (401, 311, 57, 31)
+[2025-12-28 03:19:54] [OCR] Odczytany tekst: Ł _
+re
+[2025-12-28 03:19:54] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 03:19:56] [INFO] Pozycja pola wpisywania: 429,339
+[2025-12-28 03:20:39] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 03:20:40] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 03:20:42] Znaleziono okno czatu (send) w: (2131, 1048, 57, 31)
+[2025-12-28 03:20:42] [OCR] Odczytany tekst: -- Zwierzak
+itu
+h
+[2025-12-28 03:20:42] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 03:20:45] [INFO] Pozycja pola wpisywania: 2159,1076
+[2025-12-28 03:24:39] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 03:24:40] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:24:42] Znaleziono okno czatu (send) w: (431, 341, 57, 31)
+[2025-12-28 03:24:43] [OCR] Odczytany tekst: —
+rx
+[2025-12-28 03:24:43] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 03:24:45] [INFO] Pozycja pola wpisywania: 459,369
+[2025-12-28 03:24:56] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 03:24:57] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 03:24:59] Znaleziono okno czatu (send) w: (2101, 1018, 57, 31)
+[2025-12-28 03:25:00] [OCR] Odczytany tekst: - Fi
+z
+th%mentu
+
+=
+
+.
+4
+f] Vieimir s,Źwierzak
+
+-* H
+
+.e :
+[2025-12-28 03:25:00] [AKCJA] Odpowiedź: ?
+[2025-12-28 03:25:03] [INFO] Pozycja pola wpisywania: 2129,1046
+[2025-12-28 03:25:10] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 03:25:11] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:25:13] Znaleziono okno czatu (send) w: (311, 221, 57, 31)
+[2025-12-28 03:25:13] [OCR] Odczytany tekst: "T›?A LV
+4I
+[2025-12-28 03:25:13] [AKCJA] Odpowiedź: ?
+[2025-12-28 03:25:16] [INFO] Pozycja pola wpisywania: 339,249
+[2025-12-28 03:25:25] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 03:25:26] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 03:25:29] Znaleziono okno czatu (send) w: (1619, 342, 62, 34)
+[2025-12-28 03:25:29] [OCR] Odczytany tekst: 
+[2025-12-28 03:25:29] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 03:27:45] [DETEKCJA] Wykryto kopertę w oknie 1 (Kolor: [255. 255. 255.])
+[2025-12-28 03:27:46] Kliknięto w kopertę w oknie 1 (1633,215)
+[2025-12-28 03:27:48] Znaleziono okno czatu (send) w: (1656, 374, 62, 34)
+[2025-12-28 03:27:49] [OCR] Odczytany tekst: 
+[2025-12-28 03:27:49] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 03:27:51] [INFO] Pozycja pola wpisywania: 1687,405
+[2025-12-28 03:33:00] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 03:33:01] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:33:03] Znaleziono okno czatu w: (33, 65, 378, 238)
+[2025-12-28 03:33:04] [OCR] Odczytany tekst: Lv. 20] Head : * hej mercedes
+[2025-12-28 03:33:04] [AKCJA] Odpowiedź: siema
+[2025-12-28 03:33:06] [INFO] Pozycja pola wpisywania: 222,283
+[2025-12-28 03:33:23] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 03:33:24] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:33:26] Znaleziono okno czatu (send) w: (372, 283, 57, 31)
+[2025-12-28 03:33:27] [OCR] Odczytany tekst: ?
+[2025-12-28 03:33:27] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 03:33:29] [INFO] Pozycja pola wpisywania: 400,311
+[2025-12-28 03:33:47] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 03:33:49] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:33:51] Znaleziono okno czatu (send) w: (402, 313, 57, 31)
+[2025-12-28 03:33:51] [OCR] Odczytany tekst: "
+[2025-12-28 03:33:51] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 03:33:53] [INFO] Pozycja pola wpisywania: 430,341
+[2025-12-28 03:34:04] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 03:34:05] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 03:34:07] Znaleziono okno czatu (send) w: (2161, 1078, 57, 31)
+[2025-12-28 03:34:07] [OCR] Odczytany tekst: „h
+acimir - Zwierzak
+[2025-12-28 03:34:07] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 03:34:09] [INFO] Pozycja pola wpisywania: 2189,1106
+[2025-12-28 03:34:19] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 03:34:21] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:34:23] Znaleziono okno czatu (send) w: (432, 343, 57, 31)
+[2025-12-28 03:34:23] [OCR] Odczytany tekst: A
+3
+»ł Touerzyszka @
+[2025-12-28 03:34:23] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 03:34:25] [INFO] Pozycja pola wpisywania: 460,371
+[2025-12-28 03:58:31] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 03:58:32] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:58:34] Znaleziono okno czatu w: (63, 95, 378, 238)
+[2025-12-28 03:58:34] [OCR] Odczytany tekst: Lv. 20] Head : hej mercedes
+[2025-12-28 03:58:34] [AKCJA] Odpowiedź: hej
+[2025-12-28 03:58:36] [INFO] Pozycja pola wpisywania: 252,313
+[2025-12-28 03:58:52] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 03:58:53] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 03:58:56] Znaleziono okno czatu (send) w: (402, 313, 57, 31)
+[2025-12-28 03:58:56] [OCR] Odczytany tekst: „
+SE Zy i =rosdzszmg - Zwierzek [
+j
+[2025-12-28 03:58:56] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 03:58:59] [INFO] Pozycja pola wpisywania: 430,341
+[2025-12-28 04:02:13] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:02:14] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:02:17] Znaleziono okno czatu (send) w: (312, 223, 57, 31)
+[2025-12-28 04:02:17] [OCR] Odczytany tekst: == UE
+ói M
+>
+..
+[2025-12-28 04:02:17] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 04:02:19] [INFO] Pozycja pola wpisywania: 340,251
+[2025-12-28 04:02:51] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 04:02:52] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 04:02:55] Znaleziono okno czatu (send) w: (312, 223, 57, 31)
+[2025-12-28 04:02:55] [OCR] Odczytany tekst: m
+Gi 10
+" '
+e
+,
+, .
+[2025-12-28 04:02:55] [AKCJA] Odpowiedź: ?
+[2025-12-28 04:02:57] [INFO] Pozycja pola wpisywania: 340,251
+[2025-12-28 04:06:10] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:06:11] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:06:13] Znaleziono okno czatu w: (33, 65, 378, 238)
+[2025-12-28 04:06:14] [OCR] Odczytany tekst: Lv. 20] Head : siema
+[2025-12-28 04:06:14] [AKCJA] Odpowiedź: elo
+[2025-12-28 04:06:15] [INFO] Pozycja pola wpisywania: 222,283
+[2025-12-28 04:06:21] [INFO] Pozycja X zamykania: 403,79
+[2025-12-28 04:06:35] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:06:36] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:06:39] Znaleziono okno czatu (send) w: (372, 283, 57, 31)
+[2025-12-28 04:06:39] [OCR] Odczytany tekst: 
+[2025-12-28 04:06:39] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 04:06:41] [INFO] Pozycja pola wpisywania: 400,311
+[2025-12-28 04:06:49] [INFO] Pozycja X zamykania: 427,284
+[2025-12-28 04:10:53] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:10:54] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:10:56] Znaleziono okno czatu w: (93, 125, 378, 238)
+[2025-12-28 04:10:57] [OCR] Odczytany tekst: Lv. 20] Head : siema
+[2025-12-28 04:10:57] [AKCJA] Odpowiedź: siema
+[2025-12-28 04:11:00] [INFO] Pozycja pola wpisywania: 282,343
+[2025-12-28 04:11:06] [INFO] Pozycja X zamykania: 463,139
+[2025-12-28 04:11:19] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:11:20] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:11:22] Znaleziono okno czatu w: (123, 155, 378, 238)
+[2025-12-28 04:11:22] [OCR] Odczytany tekst: Lv. 20] Head : co robisz
+[2025-12-28 04:11:22] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 04:11:25] [INFO] Pozycja pola wpisywania: 312,373
+[2025-12-28 04:11:34] [INFO] Pozycja X zamykania: 493,169
+[2025-12-28 04:12:07] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:12:08] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:12:11] Znaleziono okno czatu (send) w: (312, 223, 57, 31)
+[2025-12-28 04:12:11] [OCR] Odczytany tekst: B
+so
+l
+[2025-12-28 04:12:11] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 04:12:14] [INFO] Pozycja pola wpisywania: 340,251
+[2025-12-28 04:12:24] [INFO] Pozycja X zamykania: 367,224
+[2025-12-28 04:17:30] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:17:31] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:17:34] Znaleziono okno czatu (send) w: (342, 253, 57, 31)
+[2025-12-28 04:17:35] [OCR] Odczytany tekst: 
+[2025-12-28 04:17:35] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 04:17:37] [INFO] Pozycja pola wpisywania: 370,281
+[2025-12-28 04:17:48] [INFO] Pozycja X zamykania: 397,254
+[2025-12-28 04:17:52] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 04:17:53] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 04:17:56] Znaleziono okno czatu (send) w: (342, 253, 57, 31)
+[2025-12-28 04:17:56] [OCR] Odczytany tekst: 
+[2025-12-28 04:17:56] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 04:17:58] [INFO] Pozycja pola wpisywania: 370,281
+[2025-12-28 04:18:08] [INFO] Pozycja X zamykania: 397,254
+[2025-12-28 04:23:39] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:23:40] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:23:42] Znaleziono okno czatu w: (63, 95, 378, 238)
+[2025-12-28 04:23:43] [OCR] Odczytany tekst: Lv. 20] Head : siema
+[2025-12-28 04:23:43] [AKCJA] Odpowiedź: hej
+[2025-12-28 04:23:44] [INFO] Pozycja pola wpisywania: 252,313
+[2025-12-28 04:30:51] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:30:52] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:30:54] Znaleziono okno czatu (send) w: (980, 374, 62, 34)
+[2025-12-28 04:30:55] [OCR] Odczytany tekst: - Corporation. All rights reserved
+
+rorm PowerShell https://aka.ms/pscore6
+
+- HNUsersValientDocumentsytrae_projectsVneti
+nemtsytrae_projectsimetin> pythcn main.py
+iot ---
+
+kien: 5
+
+strzymać bota
+
+DETEKCJA] Wykryto kopertę w oknie 8 (Kolor
+lomość w oknie nr 1 (Pos: 8,8)
+
+(liknięto w kopertę w oknie 8 (745,215)
+"naleziono okno czatu (send) w: (988, 374, |
+[2025-12-28 04:30:55] [AKCJA] Odpowiedź: co?
+[2025-12-28 04:30:58] [INFO] Pozycja pola wpisywania: 1011,405
+[2025-12-28 04:31:30] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:31:31] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:31:34] Znaleziono okno czatu (send) w: (402, 313, 57, 31)
+[2025-12-28 04:31:34] [OCR] Odczytany tekst: g
+E__.
+|
+[2025-12-28 04:31:34] [AKCJA] Odpowiedź: ?
+[2025-12-28 04:31:37] [INFO] Pozycja pola wpisywania: 430,341
+[2025-12-28 04:32:14] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:32:15] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:32:18] Znaleziono okno czatu (send) w: (432, 343, 57, 31)
+[2025-12-28 04:32:18] [OCR] Odczytany tekst: —
+[2025-12-28 04:32:18] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 04:32:20] [INFO] Pozycja pola wpisywania: 460,371
+[2025-12-28 04:34:46] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:34:48] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:34:49] Znaleziono okno czatu w: (3, 35, 378, 238)
+[2025-12-28 04:34:50] [OCR] Odczytany tekst: L, 2] Vladimir : co tam?
+[2025-12-28 04:34:50] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 04:34:52] [INFO] Pozycja pola wpisywania: 192,253
+[2025-12-28 04:35:03] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 04:35:04] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 04:35:06] Znaleziono okno czatu (send) w: (312, 223, 57, 31)
+[2025-12-28 04:35:07] [OCR] Odczytany tekst: 
+[2025-12-28 04:35:07] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 04:35:09] [INFO] Pozycja pola wpisywania: 340,251
+[2025-12-28 04:38:27] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:38:28] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:38:30] Znaleziono okno czatu w: (33, 65, 378, 238)
+[2025-12-28 04:38:31] [OCR] Odczytany tekst: L, 32] Vlacimir : hej
+[2025-12-28 04:38:31] [AKCJA] Odpowiedź: siema
+[2025-12-28 04:38:33] [INFO] Pozycja pola wpisywania: 222,283
+[2025-12-28 04:38:46] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 04:38:47] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 04:38:50] Znaleziono okno czatu (send) w: (2071, 988, 57, 31)
+[2025-12-28 04:38:50] [OCR] Odczytany tekst: N cśnika
+Przyjahy Vlacimir
+- Zwierzak
+"- eż Ebonitu
+. 3
+,
+=
+[2025-12-28 04:38:50] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 04:38:53] [INFO] Pozycja pola wpisywania: 2099,1016
+[2025-12-28 04:39:05] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:39:06] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:39:08] Znaleziono okno czatu w: (63, 95, 378, 238)
+[2025-12-28 04:39:09] [OCR] Odczytany tekst: Lv. 32] Vladimir : zaraz odpisze
+[2025-12-28 04:39:09] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 04:39:11] [INFO] Pozycja pola wpisywania: 252,313
+[2025-12-28 04:43:20] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:43:21] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:43:24] Znaleziono okno czatu (send) w: (1322, 1274, 45, 24)
+[2025-12-28 04:43:24] [OCR] Odczytany tekst: == _
+spNG
+[2025-12-28 04:43:24] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 04:43:27] [INFO] Pozycja pola wpisywania: 1344,1296
+[2025-12-28 04:45:32] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:45:33] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:45:36] Znaleziono okno czatu (send) w: (402, 313, 57, 31)
+[2025-12-28 04:45:36] [OCR] Odczytany tekst: s
+[2025-12-28 04:45:36] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 04:45:39] [INFO] Pozycja pola wpisywania: 430,341
+[2025-12-28 04:45:54] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 04:45:55] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 04:45:58] Znaleziono okno czatu (send) w: (2131, 1048, 57, 31)
+[2025-12-28 04:45:58] [OCR] Odczytany tekst: Tm
+vierzak
+Żyła Srebra
+[2025-12-28 04:45:58] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 04:46:00] [INFO] Pozycja pola wpisywania: 2159,1076
+[2025-12-28 04:46:11] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:46:12] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:46:14] Znaleziono okno czatu w: (123, 155, 378, 238)
+[2025-12-28 04:46:15] [OCR] Odczytany tekst: L, 32] Vladimir : nie teraz
+[2025-12-28 04:46:15] [AKCJA] Odpowiedź: zw chwila
+[2025-12-28 04:46:17] [INFO] Pozycja pola wpisywania: 312,373
+[2025-12-28 04:47:22] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [255. 255. 255.])
+[2025-12-28 04:47:23] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 04:57:59] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 04:58:00] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 04:58:03] Znaleziono okno czatu (send) w: (2161, 1078, 57, 31)
+[2025-12-28 04:58:03] [OCR] Odczytany tekst: ebra
+[2025-12-28 04:58:03] [AKCJA] Odpowiedź: zaraz odpisze
+[2025-12-28 04:58:06] [INFO] Pozycja pola wpisywania: 2189,1106
+[2025-12-28 04:58:20] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [232.2 228.6 232.2])
+[2025-12-28 04:58:21] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 04:58:23] Znaleziono okno czatu w: (63, 95, 378, 238)
+[2025-12-28 04:58:24] [OCR] Odczytany tekst: Lv. 32] Vladimir : zaraz odpisze
+[2025-12-28 04:58:24] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 04:58:26] [INFO] Pozycja pola wpisywania: 252,313
+[2025-12-28 12:01:44] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:01:45] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:01:47] Znaleziono okno czatu w: (1762, 800, 378, 238)
+[2025-12-28 12:01:49] [OCR] Odczytany tekst: Lv. 36] mercedesamg : a
+[2025-12-28 12:01:49] [AKCJA] Odpowiedź: nie teraz
+[2025-12-28 12:01:51] [INFO] Pozycja pola wpisywania: 1951,1018
+[2025-12-28 12:07:52] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:10:59] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:11:00] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:11:03] Znaleziono okno czatu (send) w: (341, 251, 57, 31)
+[2025-12-28 12:11:03] [OCR] Odczytany tekst: p '
+dimi - Zwierzak
+[2025-12-28 12:11:03] [AKCJA] Odpowiedź: ?
+[2025-12-28 12:11:06] [INFO] Pozycja pola wpisywania: 369,279
+[2025-12-28 12:14:56] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:14:57] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:15:00] Znaleziono okno czatu (send) w: (371, 281, 57, 31)
+[2025-12-28 12:15:00] [OCR] Odczytany tekst: . Żyła Jaditu
+mir Pzwierzak
+" r
+! ;
+[2025-12-28 12:33:34] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:33:35] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:33:38] Znaleziono okno czatu (send) w: (311, 221, 57, 31)
+[2025-12-28 12:33:39] [OCR] Odczytany tekst: Grmik I
+sz ł owarzyza
+Żyfa Skamieriał. Drzewa
+ILv, 20] viacinr - Zwierzak
+[2025-12-28 12:40:55] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:40:56] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:40:58] Znaleziono okno czatu w: (0, 30, 381, 243)
+[2025-12-28 12:40:59] [OCR] Odczytany tekst: [Lv. 32] Vladmir : hej
+[2025-12-28 12:41:10] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 12:41:11] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 12:41:14] Znaleziono okno czatu (send) w: (2101, 1018, 57, 31)
+[2025-12-28 12:41:14] [OCR] Odczytany tekst: »* Vadmi - Towarzyska
+". '(I Żyła Ebo
+20] Viadimit.- Zwierzak _'
+m
+[2025-12-28 12:41:27] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:41:28] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:41:30] Znaleziono okno czatu w: (30, 60, 381, 243)
+[2025-12-28 12:51:04] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:51:05] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:51:07] Znaleziono okno czatu w: (60, 90, 381, 243)
+[2025-12-28 12:51:07] [OCR] Odczytany tekst: [Lv. 32] Vladmir : hej
+[2025-12-28 12:51:15] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 12:51:16] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 12:51:18] Znaleziono okno czatu (send) w: (2161, 1078, 57, 31)
+[2025-12-28 12:51:19] [OCR] Odczytany tekst: Żyła Ebonitu
+[2025-12-28 12:51:30] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 12:51:31] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 12:51:33] Znaleziono okno czatu w: (90, 120, 381, 243)
+[2025-12-28 12:51:33] [OCR] Odczytany tekst: [Lv. 32] Vladimi : nie teraz
+[2025-12-28 15:07:47] [DETEKCJA] Wykryto kopertę w oknie 0 (Kolor: [220.8 217.4 220.8])
+[2025-12-28 15:07:48] Kliknięto w kopertę w oknie 0 (745,215)
+[2025-12-28 15:07:50] Znaleziono okno czatu w: (119, 150, 381, 243)
+[2025-12-28 15:07:51] [OCR] Odczytany tekst: [Lv. 32] Vladmir : hej
+[2025-12-28 15:07:58] [DETEKCJA] Wykryto kopertę w oknie 4 (Kolor: [227.64 224.12 227.64])
+[2025-12-28 15:07:59] Kliknięto w kopertę w oknie 4 (2504,981)
+[2025-12-28 15:08:02] Znaleziono okno czatu (send) w: (2161, 1078, 57, 31)
+[2025-12-28 15:08:03] [OCR] Odczytany tekst: ”
+Wirzyszka
+
+Żyła Mieczi
+)
